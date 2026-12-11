@@ -1,0 +1,24 @@
+{
+  "name": "Moon Calendar",
+  "short_name": "Moon",
+  "description": "Moon Calendar shows the moon right now, a true thirteen-moons calendar beside the regular one, the church year and biblical feast days, and live air pressure for your town with plain notes on how weather can affect the body.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#322036",
+  "theme_color": "#322036",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,31 +1,41 @@
 # Moon Calendar
 
-Moon phase, a month calendar of phases and feast days, and a local barometer.
+Moon phases, calendars and feast days, set to your time zone.
 
-**Live demo:** https://kaiotei.github.io/1333-moon-calendar/
+Part of the [1333 TD&R](https://1333covenant.com/tdr/) app collection from 13 &lt;33 Covenant. Free and open source.
 
-Built by [Kaiotei](https://github.com/Kaiotei) for [13 <33 Covenant](https://1333covenant.com) and released as one of its open-source apps.
+**[Download the latest version (.zip)](https://github.com/Kaiotei/1333-moon-calendar/releases/latest/download/1333-moon-calendar.zip)** | [Live demo](https://1333covenant.com/moon.html)
 
-## Features
+## What it does
 
-- Phase, illumination and moon age computed locally (`moon-calc.js`), no API.
-- Month grid with phases, the church year and feast days.
-- Local weather: pressure, trend and sky from Open-Meteo, with place search.
+- Real moon phases, with the Gregorian and thirteen-moons calendars side by side.
+- Church and biblical feast days.
+- How changes in air pressure can affect how you feel.
 
-## Run it
+## What you set up
 
-Open `index.html` through any static server (or GitHub Pages).
+- A name for your calendar
+- Which to show: church year, biblical feasts, sun sign
+- Your town, for live air pressure
 
-## Make it yours
+## Where it runs
 
-`moon-calc.js` is standalone and reusable on its own.
+- **Web**: Upload the folder to any static host and it runs at your own web address.
+- **Android**: Open your hosted copy in Chrome and add it to your home screen to install it as an app.
+- **Desktop**: Open your hosted copy in Chrome or Edge and install it as an app. Packaged Windows, Mac and Linux builds come with setup.
 
-**Stack:** Vanilla JS, Open-Meteo.
+## Get started
+
+1. Download the zip and unzip it.
+2. Open `START-HERE.html` in your browser and follow the steps.
+3. Put the folder on any static host (Neocities, GitHub Pages, Netlify and so on).
+
+Rather not do it yourself? [Request setup](https://1333covenant.com/tdr/#app-moon) and we will set it up for you.
+
+## Privacy
+
+**Stays on your device.** What you type or edit is saved in your own browser or computer. Nothing about you is stored on our servers.
 
 ## License
 
-[AGPL-3.0](LICENSE). You can use, change and build on this. If you run a modified version for others over a network, you must share its source under the same license. Keep the credit to 13 <33 Covenant.
-
-## More from 13 <33 Covenant
-
-[1333-island-world](https://github.com/Kaiotei/1333-island-world) · [1333-changing-room](https://github.com/Kaiotei/1333-changing-room) · [1333-whole-armor](https://github.com/Kaiotei/1333-whole-armor) · [1333-globe](https://github.com/Kaiotei/1333-globe) · [1333-jacobs-ladder](https://github.com/Kaiotei/1333-jacobs-ladder) · [1333-angelhub](https://github.com/Kaiotei/1333-angelhub) · [1333-bible-study](https://github.com/Kaiotei/1333-bible-study) · [1333-guestbook](https://github.com/Kaiotei/1333-guestbook) · [1333-chat-widget](https://github.com/Kaiotei/1333-chat-widget) · [1333-contrast-check](https://github.com/Kaiotei/1333-contrast-check)
+Code: MIT, see `LICENSE`. Images and artwork: all rights reserved, see `ASSETS-LICENSE.txt`. Third-party parts: see `THIRD-PARTY.txt`.

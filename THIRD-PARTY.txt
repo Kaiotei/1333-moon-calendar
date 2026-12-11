@@ -1,0 +1,4 @@
+Third-party parts of Moon Calendar
+==================================
+
+Open-Meteo: weather and place search. Data under CC BY 4.0, attribution shown on the page. https://open-meteo.com
